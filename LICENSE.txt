@@ -1,0 +1,17 @@
+Calfish
+Copyright (c) 2026 calfishforever. All rights reserved.
+
+You may download Calfish from https://github.com/calfishforever/calfish and use it for free.
+
+Without written permission from calfishforever, you may not:
+- re-upload or share the files anywhere else (share the link to the page instead)
+- rename or rebrand Calfish, or present it as your own
+- change it, or use its code or pictures in something else
+- sell it, or put it behind a paywall, key system or ads
+
+Calfish is provided "as is", without any warranty. You use it at your own risk.
+
+Parts made by others keep their own licenses, and nothing here limits those:
+- AutoHotkey, GNU GPL v2: https://github.com/AutoHotkey/AutoHotkey
+- Roboto and Roboto Condensed fonts, Apache License 2.0, Copyright 2011 Google Inc.:
+  https://www.apache.org/licenses/LICENSE-2.0

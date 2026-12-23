@@ -66,7 +66,8 @@ From 0.9.15 on, an **Update** button shows up on the Home page when there's a ne
 - **Macros can still break Roblox's or Fisch's rules and cost you your account.** Check the current rules, and use it at your own risk.
 - Not made by or connected to Roblox or Fisch.
 
-**IMPORTANT!!!**
--# Windows only. You may see a blue "Windows protected your PC" screen, because Calfish is new and isn't signed. If you got it from the GitHub page above, click More info, then Run anyway. If your antivirus names an actual virus, don't run it and send me a screenshot. Macros can break Roblox's or Fisch's rules and get your account banned, so use it at your own risk.
+## 📄 Copyright
 
-Contact at: calfishbusiness@gmail.com or comment on this GitHub post.
+© 2026 calfishforever. All rights reserved. Calfish is free to download and use, but please don't re-upload, rename, change or sell it. Share this page instead. The details are in [LICENSE.txt](LICENSE.txt).
+
+**This is the only official place to get Calfish.** If you got it anywhere else, it may not be the real one.
