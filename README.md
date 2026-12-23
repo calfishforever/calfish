@@ -25,7 +25,7 @@ No AutoHotkey needed · No admin rights · Updates with one click
 |---|---|
 | 🎣 **Full auto** | Casts, shakes and reels by itself, and casts again when nothing bites |
 | 🎯 **Reads the bar's shape** | Finds edges and middle, even when the bar shrinks, grows or changes color |
-| 🌿 **Special rods** | Knows Verdant Oath and both Noiseform bars |
+| 🌿 **Special rods** | Knows Verdant Oath, both Noiseform bars and Pinion's Aria |
 | 🧠 **Learns new rods** | Reel one fish by hand while it watches, then show it where the bar is |
 | 💎 **Auto appraise** | Pick from 33 mutations, plus Shiny, Sparkling, Alpha, Big and Giant |
 | 🏆 **Levels and trophies** | Your own fish grows with every reel |
