@@ -25,14 +25,16 @@ No AutoHotkey needed · No admin rights · Updates with one click
 |---|---|
 | 🎣 **Full auto** | Casts, shakes and reels by itself, and casts again when nothing bites |
 | 🎯 **Reads the bar's shape** | Finds edges and middle, even when the bar shrinks, grows or changes color |
-| 🌿 **Special rods** | Knows Verdant Oath, both Noiseform bars and Pinion's Aria |
-| 🧠 **Learns new rods** | Reel one fish by hand while it watches, then show it where the bar is |
+| 🌿 **Special rods** | Knows Verdant Oath, both Noiseform bars, Pinion's Aria, Halibut Harpoon and MiguRod with their mastery, and Black Fairy. It tells by the bar which one you're holding |
+| 🧠 **Learns new rods** | Reel one fish by hand while it watches, then show it where the bar is. Room for 30 rods |
 | 💎 **Auto appraise** | Pick from 33 mutations, plus Shiny, Sparkling, Alpha, Big and Giant |
+| 📖 **Catch list** | Keeps what you caught, with weights and mutations |
+| 💬 **Discord messages** | Rare catches and stops, sent to your own channel. Off until you set it up |
 | 🏆 **Levels and trophies** | Your own fish grows with every reel |
 | 🎨 **Make it yours** | Six themes, six colors, your own hotkeys and a mini bar |
 
 <div align="center">
-<img src="showcase.png" width="820" alt="The Rods, Appraise, Look and Trophies pages in different themes">
+<img src="showcase.png" width="820" alt="The Rods, Catches, Appraise and Look pages in different themes">
 </div>
 
 ## 🚀 Get started
@@ -54,7 +56,7 @@ No AutoHotkey needed · No admin rights · Updates with one click
 | **F5** | Auto appraise |
 | **F10** | Quit |
 
-You can change them all on the Hotkeys page.
+You can change them all under Settings, Hotkeys.
 
 ## 🔄 Updates
 
@@ -64,6 +66,7 @@ From 0.9.15 on, an **Update** button shows up on the Home page when there's a ne
 
 - Calfish only looks at the screen and uses normal mouse and keyboard input. It doesn't inject anything into Roblox.
 - **Macros can still break Roblox's or Fisch's rules and cost you your account.** Check the current rules, and use it at your own risk.
+- If you use Discord messages, don't share your `Calfish.ini`: your webhook is in it.
 - Not made by or connected to Roblox or Fisch.
 
 ## 📄 Copyright
